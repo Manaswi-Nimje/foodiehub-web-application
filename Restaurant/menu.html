@@ -1,0 +1,440 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Food Menu | FoodieHub</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<!-- PAGE TITLE -->
+
+<section class="container mt-5 text-center">
+
+
+
+<h1 class="menu-title">
+    Our Food Menu
+</h1>
+
+<p class="menu-subtitle">
+    Choose your favourite dishes
+</p>
+
+</section>
+
+<!-- FILTER BUTTONS -->
+
+<section class="container text-center mt-4">
+
+<button class="btn btn-warning m-2 filter-btn" data-filter="all">
+All
+</button>
+
+<button class="btn btn-outline-warning m-2 filter-btn" data-filter="pizza">
+Pizza
+</button>
+
+<button class="btn btn-outline-warning m-2 filter-btn" data-filter="burger">
+Burger
+</button>
+
+<button class="btn btn-outline-warning m-2 filter-btn" data-filter="drink">
+Drinks
+</button>
+
+<button class="btn btn-outline-warning m-2 filter-btn" data-filter="dessert">
+Desserts
+</button>
+
+</section>
+
+<!-- FOOD ITEMS -->
+
+<section class="container mt-4">
+
+<div class="row g-4">
+
+<!-- Margherita Pizza -->
+
+<div class="col-lg-4 col-md-6 food-item pizza">
+
+<div class="food-card text-center p-3">
+
+<img src="images/pizza.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Margherita Pizza</h5>
+
+<p>₹269</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<!-- Chicken Burger -->
+
+<div class="col-lg-4 col-md-6 food-item burger">
+
+<div class="food-card text-center p-3">
+
+<img src="images/ChickenBurger.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Chicken Burger</h5>
+
+<p>₹199</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<!-- Cold Drink -->
+
+<div class="col-lg-4 col-md-6 food-item drink">
+
+<div class="food-card text-center p-3">
+
+<img src="images/colddrink.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Cold Drink</h5>
+
+<p>₹169</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<!-- Chocolate Cake -->
+
+<div class="col-lg-4 col-md-6 food-item dessert">
+
+<div class="food-card text-center p-3">
+
+<img src="images/dessert.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Chocolate Cake</h5>
+
+<p>₹249</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<!-- Pepperoni Pizza -->
+
+<div class="col-lg-4 col-md-6 food-item pizza">
+
+<div class="food-card text-center p-3">
+
+<img src="images/pizza2.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Pepperoni Pizza</h5>
+
+<p>₹399</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<!-- BBQ Chicken Pizza -->
+
+<div class="col-lg-4 col-md-6 food-item pizza">
+
+<div class="food-card text-center p-3">
+
+<img src="images/BBQ Pizza.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">BBQ Chicken Pizza</h5>
+
+<p>₹429</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div class="col-lg-4 col-md-6 food-item burger">
+
+<div class="food-card text-center p-3">
+
+<img src="images/VegSupremeBurger.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Veg Supreme  Burger</h5>
+
+<p>₹199</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+
+<div class="col-lg-4 col-md-6 food-item dessert">
+
+<div class="food-card text-center p-3">
+
+<img src="images/Choco Lava.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Chocolate Lava Cake</h5>
+
+<p>₹249</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+
+<div class="col-lg-4 col-md-6 food-item drink">
+
+<div class="food-card text-center p-3">
+
+<img src="images/Virgin Mojito.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Virgin Mojito</h5>
+
+<p>₹190</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div class="col-lg-4 col-md-6 food-item dessert">
+
+<div class="food-card text-center p-3">
+
+<img src="images/RedVelvetcake.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Red Velvet Cake</h5>
+
+<p>₹249</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+
+<div class="col-lg-4 col-md-6 food-item drink">
+
+<div class="food-card text-center p-3">
+
+<img src="images/Blue Lagoon.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Blue Lagoon</h5>
+
+<p>₹179</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div class="col-lg-4 col-md-6 food-item dessert">
+
+<div class="food-card text-center p-3">
+
+<img src="images/Brownie.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Brownie Sundae</h5>
+
+<p>₹249</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+
+<div class="col-lg-4 col-md-6 food-item drink">
+
+<div class="food-card text-center p-3">
+
+<img src="images/Chocolate Shake.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Chocolate Shake</h5>
+
+<p>₹199</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+<!-- Paneer Tikka Pizza -->
+
+<div class="col-lg-4 col-md-6 food-item pizza">
+
+<div class="food-card text-center p-3">
+
+<img src="images/Paneer Tikka Pizza.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Paneer Tikka Pizza</h5>
+
+<p>₹369</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<div class="col-lg-4 col-md-6 food-item burger">
+
+<div class="food-card text-center p-3">
+
+<img src="images/PannerTikkaBurger.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Panner Tikka Burger</h5>
+
+<p>₹179</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+<div class="col-lg-4 col-md-6 food-item drink">
+
+<div class="food-card text-center p-3">
+
+<img src="images/Strawberry Cocktail.jpg" class="img-fluid rounded">
+
+<h5 class="mt-3">Strawberry Cocktail</h5>
+
+<p>₹189</p>
+
+<button class="btn btn-danger add-cart">
+Add to Cart
+</button>
+
+</div>
+
+</div>
+
+<!-- Veg Burger -->
+
+<div class="col-lg-4 col-md-6 food-item burger">
+    <div class="food-card text-center p-3">
+
+        <img src="images/burger2.jpg" class="img-fluid rounded">
+
+        <h5 class="food-name mt-3">
+            Veg Burger
+        </h5>
+
+        <p class="price">₹179</p>
+
+        <button class="btn btn-danger add-cart">
+            Add to Cart
+        </button>
+
+    </div>
+</div>
+</div>
+
+
+</section>
+
+<div id="footer"></div>
+
+<script>
+
+$(function(){
+
+$("#header").load("header.html");
+$("#footer").load("footer.html");
+
+});
+
+$(".filter-btn").click(function(){
+
+let value = $(this).attr("data-filter");
+
+if(value == "all"){
+
+$(".food-item").show(400);
+
+}
+
+else{
+
+$(".food-item").not("." + value).hide(400);
+$(".food-item").filter("." + value).show(400);
+
+}
+
+});
+
+</script>
+
+<script src="js/script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
