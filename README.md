@@ -76,8 +76,8 @@ flowchart LR
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/FoodieHub-Restaurant.git
-cd FoodieHub-Restaurant
+git clone https://github.com/Manaswi-Nimje/foodiehub-web-application.git
+cd foodiehub-web-application
 ```
 
 ### 2. Run it
@@ -198,9 +198,10 @@ This project is licensed under the **MIT License**.
 
 ## 👩‍💻 Author
 
-**Your Name**
-[GitHub](https://github.com/<your-username>) · [Repository](https://github.com/<your-username>/FoodieHub-Restaurant)
+## 👩‍💻 Author
 
+**Manaswi Nimje**
+[GitHub](https://github.com/Manaswi-Nimje) · [Repository](https://github.com/Manaswi-Nimje/foodiehub-web-application)
 <div align="center">
 
 ⭐ If you found this project useful, consider giving it a star!
