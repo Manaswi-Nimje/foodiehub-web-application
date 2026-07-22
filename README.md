@@ -140,31 +140,31 @@ FoodieHub-Restaurant/
 ## 📸 Screenshots
 
 ## Home
-![Home](Screenshots/Home.png)
+![Home](Restaurant/Screenshots/Home.png)
 
 ## Header / Navigation
-![Header](Screenshots/Header.png)
+![Header](Restaurant/Screenshots/Header.png)
 
 ## Menu
-![Menu](Screenshots/Menu.png)
+![Menu](Restaurant/Screenshots/Menu.png)
 
 ## Offers
-![Offers](Screenshots/Offers.png)
+![Offers](Restaurant/Screenshots/Offers.png)
 
 ## Gallery
-![Gallery](Screenshots/Gallery.png)
+![Gallery](Restaurant/Screenshots/Gallery.png)
 
 ## About
-![About](Screenshots/About.png)
+![About](Restaurant/Screenshots/About.png)
 
 ## Contact
-![Contact](Screenshots/Contact.png)
+![Contact](Restaurant/Screenshots/Contact.png)
 
 ## Cart
-![Cart](Screenshots/Cart.png)
+![Cart](Restaurant/Screenshots/Cart.png)
 
 ## Footer
-![Footer](Screenshots/Footer.png)
+![Footer](Restaurant/Screenshots/Footer.png)
 
 ## 🛒 How the Cart Works
 
